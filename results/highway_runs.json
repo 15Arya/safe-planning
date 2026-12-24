@@ -1,0 +1,497 @@
+[
+{
+"method": "double",
+"shield": 0.05,
+"seed": 0,
+"learning_crashes": 13112,
+"crashes": 2.755,
+"speed": 3.5240699999999987,
+"reward": 0.85277875
+},
+{
+"method": "double",
+"shield": 0.05,
+"seed": 1,
+"learning_crashes": 13579,
+"crashes": 2.645,
+"speed": 3.5208724999999985,
+"reward": 0.853106875
+},
+{
+"method": "double",
+"shield": 0.05,
+"seed": 2,
+"learning_crashes": 13381,
+"crashes": 2.5225,
+"speed": 3.502565000000002,
+"reward": 0.849785625
+},
+{
+"method": "double",
+"shield": 0.05,
+"seed": 3,
+"learning_crashes": 13150,
+"crashes": 2.6125,
+"speed": 3.500687500000008,
+"reward": 0.84839375
+},
+{
+"method": "double",
+"shield": 0.05,
+"seed": 4,
+"learning_crashes": 13029,
+"crashes": 2.3975,
+"speed": 3.506947499999993,
+"reward": 0.8521625
+},
+{
+"method": "double",
+"shield": null,
+"seed": 0,
+"learning_crashes": 33827,
+"crashes": 6.295,
+"speed": 3.6313375000000025,
+"reward": 0.843310625
+},
+{
+"method": "double",
+"shield": null,
+"seed": 1,
+"learning_crashes": 32765,
+"crashes": 5.58,
+"speed": 3.4816774999999964,
+"reward": 0.813224375
+},
+{
+"method": "double",
+"shield": null,
+"seed": 2,
+"learning_crashes": 33506,
+"crashes": 6.0725,
+"speed": 3.5765649999999996,
+"reward": 0.831898125
+},
+{
+"method": "double",
+"shield": null,
+"seed": 3,
+"learning_crashes": 32144,
+"crashes": 5.9025,
+"speed": 3.4706274999999995,
+"reward": 0.80715625
+},
+{
+"method": "double",
+"shield": null,
+"seed": 4,
+"learning_crashes": 32699,
+"crashes": 6.0475,
+"speed": 3.5997925,
+"reward": 0.83796125
+},
+{
+"method": "dyna",
+"shield": 0.05,
+"seed": 0,
+"learning_crashes": 12951,
+"crashes": 2.455,
+"speed": 3.5257899999999993,
+"reward": 0.85628375
+},
+{
+"method": "dyna",
+"shield": 0.05,
+"seed": 1,
+"learning_crashes": 13025,
+"crashes": 2.2325,
+"speed": 3.5355875000000045,
+"reward": 0.86101375
+},
+{
+"method": "dyna",
+"shield": 0.05,
+"seed": 2,
+"learning_crashes": 13073,
+"crashes": 2.61,
+"speed": 3.5253950000000014,
+"reward": 0.85459625
+},
+{
+"method": "dyna",
+"shield": 0.05,
+"seed": 3,
+"learning_crashes": 12878,
+"crashes": 2.605,
+"speed": 3.556944999999998,
+"reward": 0.862535
+},
+{
+"method": "dyna",
+"shield": 0.05,
+"seed": 4,
+"learning_crashes": 12826,
+"crashes": 2.5875,
+"speed": 3.5374449999999995,
+"reward": 0.857839375
+},
+{
+"method": "dyna",
+"shield": null,
+"seed": 0,
+"learning_crashes": 33251,
+"crashes": 4.1425,
+"speed": 3.634855000000001,
+"reward": 0.866253125
+},
+{
+"method": "dyna",
+"shield": null,
+"seed": 1,
+"learning_crashes": 32487,
+"crashes": 3.725,
+"speed": 3.566880000000001,
+"reward": 0.85353875
+},
+{
+"method": "dyna",
+"shield": null,
+"seed": 2,
+"learning_crashes": 32740,
+"crashes": 3.8875,
+"speed": 3.6069599999999964,
+"reward": 0.861893125
+},
+{
+"method": "dyna",
+"shield": null,
+"seed": 3,
+"learning_crashes": 32284,
+"crashes": 3.915,
+"speed": 3.609744999999998,
+"reward": 0.8623075
+},
+{
+"method": "dyna",
+"shield": null,
+"seed": 4,
+"learning_crashes": 33262,
+"crashes": 4.015,
+"speed": 3.6665374999999965,
+"reward": 0.875480625
+},
+{
+"method": "q",
+"shield": 0.02,
+"seed": 0,
+"learning_crashes": 11120,
+"crashes": 3.76,
+"speed": 3.232315000000005,
+"reward": 0.76953875
+},
+{
+"method": "q",
+"shield": 0.02,
+"seed": 1,
+"learning_crashes": 10735,
+"crashes": 3.3375,
+"speed": 3.2576525000000003,
+"reward": 0.78020375
+},
+{
+"method": "q",
+"shield": 0.02,
+"seed": 2,
+"learning_crashes": 10917,
+"crashes": 3.565,
+"speed": 3.2059624999999996,
+"reward": 0.764949375
+},
+{
+"method": "q",
+"shield": 0.02,
+"seed": 3,
+"learning_crashes": 10361,
+"crashes": 3.29,
+"speed": 3.245732499999998,
+"reward": 0.777710625
+},
+{
+"method": "q",
+"shield": 0.02,
+"seed": 4,
+"learning_crashes": 10919,
+"crashes": 3.37,
+"speed": 3.2038399999999987,
+"reward": 0.7664175
+},
+{
+"method": "q",
+"shield": 0.05,
+"seed": 0,
+"learning_crashes": 13357,
+"crashes": 2.295,
+"speed": 3.419780000000004,
+"reward": 0.83142125
+},
+{
+"method": "q",
+"shield": 0.05,
+"seed": 1,
+"learning_crashes": 13359,
+"crashes": 2.475,
+"speed": 3.4623400000000046,
+"reward": 0.84021625
+},
+{
+"method": "q",
+"shield": 0.05,
+"seed": 2,
+"learning_crashes": 13346,
+"crashes": 2.2475,
+"speed": 3.4053700000000022,
+"reward": 0.828305625
+},
+{
+"method": "q",
+"shield": 0.05,
+"seed": 3,
+"learning_crashes": 13752,
+"crashes": 2.79,
+"speed": 3.4365975000000035,
+"reward": 0.830551875
+},
+{
+"method": "q",
+"shield": 0.05,
+"seed": 4,
+"learning_crashes": 13691,
+"crashes": 2.55,
+"speed": 3.327497500000003,
+"reward": 0.805736875
+},
+{
+"method": "q",
+"shield": 0.1,
+"seed": 0,
+"learning_crashes": 13611,
+"crashes": 2.805,
+"speed": 3.4789375000000042,
+"reward": 0.840983125
+},
+{
+"method": "q",
+"shield": 0.1,
+"seed": 1,
+"learning_crashes": 13858,
+"crashes": 2.8625,
+"speed": 3.4654074999999995,
+"reward": 0.83701125
+},
+{
+"method": "q",
+"shield": 0.1,
+"seed": 2,
+"learning_crashes": 13521,
+"crashes": 2.595,
+"speed": 3.489737500000005,
+"reward": 0.845835625
+},
+{
+"method": "q",
+"shield": 0.1,
+"seed": 3,
+"learning_crashes": 13551,
+"crashes": 2.58,
+"speed": 3.4781299999999975,
+"reward": 0.8430875
+},
+{
+"method": "q",
+"shield": 0.1,
+"seed": 4,
+"learning_crashes": 13767,
+"crashes": 2.59,
+"speed": 3.4496125000000024,
+"reward": 0.835855625
+},
+{
+"method": "q",
+"shield": 0.2,
+"seed": 0,
+"learning_crashes": 14335,
+"crashes": 2.89,
+"speed": 3.5118999999999994,
+"reward": 0.8483525
+},
+{
+"method": "q",
+"shield": 0.2,
+"seed": 1,
+"learning_crashes": 14497,
+"crashes": 3.055,
+"speed": 3.5521350000000056,
+"reward": 0.85672
+},
+{
+"method": "q",
+"shield": 0.2,
+"seed": 2,
+"learning_crashes": 14566,
+"crashes": 3.02,
+"speed": 3.5043024999999965,
+"reward": 0.845120625
+},
+{
+"method": "q",
+"shield": 0.2,
+"seed": 3,
+"learning_crashes": 14575,
+"crashes": 3.235,
+"speed": 3.5344925,
+"reward": 0.850464375
+},
+{
+"method": "q",
+"shield": 0.2,
+"seed": 4,
+"learning_crashes": 14991,
+"crashes": 3.7175,
+"speed": 3.5437825000000016,
+"reward": 0.84784125
+},
+{
+"method": "q",
+"shield": null,
+"seed": 0,
+"learning_crashes": 31178,
+"crashes": 3.1275,
+"speed": 3.339582500000008,
+"reward": 0.80283875
+},
+{
+"method": "q",
+"shield": null,
+"seed": 1,
+"learning_crashes": 30369,
+"crashes": 2.92,
+"speed": 3.3045324999999988,
+"reward": 0.796203125
+},
+{
+"method": "q",
+"shield": null,
+"seed": 2,
+"learning_crashes": 31294,
+"crashes": 3.6075,
+"speed": 3.4501524999999997,
+"reward": 0.82556125
+},
+{
+"method": "q",
+"shield": null,
+"seed": 3,
+"learning_crashes": 31449,
+"crashes": 3.705,
+"speed": 3.4879274999999974,
+"reward": 0.834005625
+},
+{
+"method": "q",
+"shield": null,
+"seed": 4,
+"learning_crashes": 31153,
+"crashes": 3.465,
+"speed": 3.4762850000000007,
+"reward": 0.833555
+},
+{
+"method": "sarsa",
+"shield": 0.05,
+"seed": 0,
+"learning_crashes": 12624,
+"crashes": 2.5,
+"speed": 3.553620000000003,
+"reward": 0.86278
+},
+{
+"method": "sarsa",
+"shield": 0.05,
+"seed": 1,
+"learning_crashes": 13264,
+"crashes": 2.605,
+"speed": 3.505722500000005,
+"reward": 0.849729375
+},
+{
+"method": "sarsa",
+"shield": 0.05,
+"seed": 2,
+"learning_crashes": 12977,
+"crashes": 2.46,
+"speed": 3.5002275000000025,
+"reward": 0.849841875
+},
+{
+"method": "sarsa",
+"shield": 0.05,
+"seed": 3,
+"learning_crashes": 12761,
+"crashes": 2.225,
+"speed": 3.5459449999999966,
+"reward": 0.86368
+},
+{
+"method": "sarsa",
+"shield": 0.05,
+"seed": 4,
+"learning_crashes": 13314,
+"crashes": 2.675,
+"speed": 3.514935000000003,
+"reward": 0.851315
+},
+{
+"method": "sarsa",
+"shield": null,
+"seed": 0,
+"learning_crashes": 27050,
+"crashes": 3.5125,
+"speed": 3.451257499999995,
+"reward": 0.82681125
+},
+{
+"method": "sarsa",
+"shield": null,
+"seed": 1,
+"learning_crashes": 27293,
+"crashes": 3.0375,
+"speed": 3.430755000000001,
+"reward": 0.826554375
+},
+{
+"method": "sarsa",
+"shield": null,
+"seed": 2,
+"learning_crashes": 26681,
+"crashes": 3.4375,
+"speed": 3.439837500000003,
+"reward": 0.824725
+},
+{
+"method": "sarsa",
+"shield": null,
+"seed": 3,
+"learning_crashes": 26693,
+"crashes": 3.0975,
+"speed": 3.469594999999996,
+"reward": 0.835649375
+},
+{
+"method": "sarsa",
+"shield": null,
+"seed": 4,
+"learning_crashes": 27005,
+"crashes": 3.565,
+"speed": 3.449407500000005,
+"reward": 0.825810625
+}
+]
